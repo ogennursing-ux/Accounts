@@ -1,5 +1,5 @@
 <meta charset="utf-8">
-<title>המוח של עוגן · מפת מערכת</title>
+<title>המוח של עוגן · מפת העסק המלאה</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 :root{
@@ -10,10 +10,8 @@
   --glow-ok:rgba(53,207,198,.55); --glow-warn:rgba(231,174,69,.5); --glow-gap:rgba(242,107,91,.5);
 }
 :root[data-theme="light"]{
-  --bg:#EEF4F4; --bg2:#F7FBFB; --panel:#FFFFFF; --line:#D7E4E4;
-  --text:#12363C; --soft:#41666B; --faint:#7E9B9E;
-  --ok:#0E938C; --warn:#B07A1E; --gap:#C0483A;
-  --thread:#BDD1D1; --brass:#B0803A;
+  --bg:#EEF4F4; --bg2:#F7FBFB; --panel:#FFFFFF; --line:#D7E4E4; --text:#12363C; --soft:#41666B; --faint:#7E9B9E;
+  --ok:#0E938C; --warn:#B07A1E; --gap:#C0483A; --thread:#BDD1D1; --brass:#B0803A;
   --glow-ok:rgba(14,147,140,.28); --glow-warn:rgba(176,122,30,.25); --glow-gap:rgba(192,72,58,.25);
 }
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
@@ -22,56 +20,54 @@
   --glow-ok:rgba(14,147,140,.28); --glow-warn:rgba(176,122,30,.25); --glow-gap:rgba(192,72,58,.25);
 }}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%}
-body{background:radial-gradient(120% 100% at 70% 0%,var(--bg2),var(--bg));color:var(--text);direction:rtl;
-  font-family:'Assistant','Heebo',system-ui,'Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased;min-height:100%}
+html,body{margin:0}
+body{background:radial-gradient(120% 100% at 60% 0%,var(--bg2),var(--bg));color:var(--text);direction:rtl;
+  font-family:'Assistant','Heebo',system-ui,'Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh}
 h1,h2,h3{font-family:'Frank Ruhl Libre','Noto Serif Hebrew','David Libre',Georgia,serif;font-weight:700;text-wrap:balance;margin:0}
 .tabnum{font-variant-numeric:tabular-nums}
 
-.top{padding:22px 26px 6px;max-width:1200px;margin:0 auto}
+.top{padding:22px 26px 6px;max-width:1240px;margin:0 auto}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.8rem;font-weight:600;color:var(--ok);margin-bottom:10px}
 .brainmark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--ok),var(--brass));
   display:grid;place-items:center;color:#04191b;font-size:15px}
 h1{font-size:clamp(1.6rem,3.4vw,2.4rem);letter-spacing:-.01em}
 h1 span{color:var(--soft);font-weight:400}
-.tag{color:var(--soft);max-width:70ch;margin:8px 0 0;font-size:1rem}
+.tag{color:var(--soft);max-width:74ch;margin:8px 0 0;font-size:1rem}
 .tag b{color:var(--brass)}
 
-.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:1200px;margin:16px auto 0;padding:0 26px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:1240px;margin:16px auto 0;padding:0 26px}
 .chip{font-size:.83rem;font-weight:600;padding:6px 13px;border-radius:999px;border:1px solid var(--line);
   background:var(--panel);color:var(--soft);cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:.15s}
 .chip:hover{border-color:var(--ok)}
 .chip[aria-pressed="true"]{color:var(--text);border-color:var(--ok)}
 .chip .d{width:9px;height:9px;border-radius:50%}
-.chip.ok .d{background:var(--ok)} .chip.warn .d{background:var(--warn)} .chip.gap .d{background:var(--gap)}
-.chip.all .d{background:var(--soft)}
-
-.legend{display:flex;flex-wrap:wrap;gap:16px;max-width:1200px;margin:12px auto 0;padding:0 26px;font-size:.8rem;color:var(--soft)}
+.chip.ok .d{background:var(--ok)} .chip.warn .d{background:var(--warn)} .chip.gap .d{background:var(--gap)} .chip.all .d{background:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;max-width:1240px;margin:12px auto 0;padding:0 26px;font-size:.8rem;color:var(--soft)}
 .legend span{display:inline-flex;align-items:center;gap:8px}
 .legend .wire{width:26px;height:0;border-top:2px solid var(--thread)}
 .legend .wire.dream{border-top:2px dashed var(--brass)}
 
-.stage{display:grid;grid-template-columns:1fr 320px;gap:18px;max-width:1200px;margin:14px auto 30px;padding:0 26px;align-items:start}
-@media (max-width:880px){.stage{grid-template-columns:1fr}}
-.map{position:relative;background:
-   radial-gradient(80% 70% at 50% 45%,color-mix(in srgb,var(--ok) 8%,transparent),transparent 70%);
+.stage{display:grid;grid-template-columns:1fr 330px;gap:18px;max-width:1240px;margin:14px auto 30px;padding:0 26px;align-items:start}
+@media (max-width:900px){.stage{grid-template-columns:1fr}}
+.map{position:relative;background:radial-gradient(75% 65% at 50% 48%,color-mix(in srgb,var(--ok) 7%,transparent),transparent 70%);
   border:1px solid var(--line);border-radius:18px;overflow:hidden}
 svg{display:block;width:100%;height:auto;touch-action:manipulation}
 
-/* edges */
-.edge{fill:none;stroke:var(--thread);stroke-width:1.4;opacity:.5;stroke-linecap:round}
-.edge.dream{stroke:var(--brass);stroke-width:1.2;stroke-dasharray:4 7;opacity:.42;animation:flow 6s linear infinite}
+.edge{fill:none;stroke:var(--thread);stroke-width:1.3;opacity:.45;stroke-linecap:round}
+.edge.core{opacity:.16;stroke-width:1}
+.edge.dream{stroke:var(--brass);stroke-width:1.1;stroke-dasharray:4 7;opacity:.4;animation:flow 6s linear infinite}
+.edge.dream.core{opacity:.16}
 @keyframes flow{to{stroke-dashoffset:-110}}
-.edge.hot{opacity:1;stroke-width:2.4}
-.edge.dream.hot{opacity:.95;stroke-width:2}
-.edge.dim{opacity:.05}
+.edge.hot{opacity:1;stroke-width:2.3}
+.edge.dream.hot{opacity:.95;stroke-width:1.9}
+.edge.dim{opacity:.04}
 
-/* nodes */
+.deptlabel{fill:var(--faint);font-size:12px;font-weight:700;opacity:.5;font-family:'Frank Ruhl Libre',Georgia,serif;letter-spacing:.02em}
+
 .node{cursor:pointer}
 .node .dot{transition:r .2s,opacity .2s}
-.node .lbl{font-size:12px;fill:var(--text);font-weight:600;pointer-events:none;paint-order:stroke;
-  stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
-.node .num{font-size:9px;font-weight:700;fill:#04191b;pointer-events:none;text-anchor:middle}
+.node .lbl{font-size:11.5px;fill:var(--text);font-weight:600;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round}
+.node .num{font-size:8.5px;font-weight:700;fill:#04191b;pointer-events:none;text-anchor:middle}
 .node.ok .dot{fill:var(--ok);filter:drop-shadow(0 0 5px var(--glow-ok))}
 .node.warn .dot{fill:var(--warn);filter:drop-shadow(0 0 5px var(--glow-warn))}
 .node.gap .dot{fill:var(--gap);filter:drop-shadow(0 0 5px var(--glow-gap))}
@@ -81,167 +77,171 @@ svg{display:block;width:100%;height:auto;touch-action:manipulation}
 .node.sel .halo{opacity:.9}
 .node.breathe .dot{animation:breathe 4s ease-in-out infinite}
 @keyframes breathe{0%,100%{opacity:.85}50%{opacity:1}}
-.node.faded{opacity:.16}
+.node.faded{opacity:.14}
 .node:focus-visible .halo{opacity:.7}
+@media (prefers-reduced-motion:reduce){.edge.dream{animation:none}.node.breathe .dot{animation:none}}
 
-@media (prefers-reduced-motion:reduce){
-  .edge.dream{animation:none}
-  .node.breathe .dot{animation:none}
-}
-
-/* detail panel */
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;position:sticky;top:14px}
 .panel .phead{display:flex;align-items:flex-start;gap:10px;margin-bottom:4px}
-.panel .pnum{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:700;font-size:.95rem;color:#04191b;
-  width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:none}
+.panel .pnum{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:700;font-size:.95rem;color:#04191b;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:none}
 .panel.ok .pnum{background:var(--ok)} .panel.warn .pnum{background:var(--warn)} .panel.gap .pnum{background:var(--gap)}
 .panel .ptitle{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:700;font-size:1.2rem;line-height:1.25;flex:1}
-.pstatus{font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px;display:inline-block;margin:2px 0 12px}
+.pdept{font-size:.74rem;color:var(--brass);font-weight:600;margin:0 0 10px}
+.pstatus{font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:999px;display:inline-block;margin:0 0 4px}
 .pstatus.ok{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
 .pstatus.warn{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
 .pstatus.gap{background:color-mix(in srgb,var(--gap) 20%,transparent);color:var(--gap)}
 .pblock{margin-top:12px}
-.pblock .h{font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--faint);margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.pblock .h{font-size:.72rem;font-weight:700;letter-spacing:.04em;margin-bottom:6px}
 .pblock .h.yes{color:var(--ok)} .pblock .h.no{color:var(--gap)}
 .pblock p{margin:0;font-size:.9rem;color:var(--soft);line-height:1.55}
 .plinks{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
 .plinks .h{font-size:.72rem;font-weight:700;color:var(--faint);margin-bottom:7px}
-.plinks .lk{display:inline-block;font-size:.78rem;padding:4px 9px;margin:0 0 5px 5px;border-radius:7px;
-  background:var(--bg2);border:1px solid var(--line);color:var(--soft);cursor:pointer}
+.plinks .lk{display:inline-block;font-size:.77rem;padding:4px 9px;margin:0 0 5px 5px;border-radius:7px;background:var(--bg2);border:1px solid var(--line);color:var(--soft);cursor:pointer}
 .plinks .lk.dream{border-style:dashed;border-color:var(--brass);color:var(--brass)}
 .plinks .lk:hover{border-color:var(--ok);color:var(--text)}
-.pintro{color:var(--soft);font-size:.92rem;line-height:1.6}
-.pintro b{color:var(--text)}
+.pintro{color:var(--soft);font-size:.92rem;line-height:1.6}.pintro b{color:var(--text)}
 .reset{margin-top:14px;font-size:.8rem;color:var(--faint);background:none;border:none;cursor:pointer;text-decoration:underline;padding:0}
-footer{max-width:1200px;margin:0 auto;padding:6px 26px 34px;color:var(--faint);font-size:.82rem}
-.toggle{position:fixed;top:14px;left:14px;z-index:9;background:var(--panel);border:1px solid var(--line);border-radius:999px;
-  padding:7px 12px;font-size:.78rem;font-weight:600;color:var(--soft);cursor:pointer}
+footer{max-width:1240px;margin:0 auto;padding:6px 26px 34px;color:var(--faint);font-size:.82rem}
+.toggle{position:fixed;top:14px;left:14px;z-index:9;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:.78rem;font-weight:600;color:var(--soft);cursor:pointer}
 .toggle:focus-visible,.chip:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
 </style>
 
 <button class="toggle" id="tg">◐ תצוגה</button>
 
 <div class="top">
-  <div class="eyebrow"><span class="brainmark">⚓</span> המוח של עוגן · מפת המערכת החיה</div>
-  <h1>מה בנינו, ומה עדיין חסר <span>— כמפת עצבים אחת</span></h1>
-  <p class="tag">כל מודול הוא נוירון; כל חוט הוא סינפסה. חוט <b>מלא</b> = חיבור שכבר קיים ועובד · חוט <b>מקווקו בזהב</b> = החלום — חיבור שעדיין לא נבנה. הגרעין באמצע אמור לחבר את הכול — וזה בדיוק החלק החסר. לחצו על נוירון כדי לראות מה יש בו, מה אין, ולמה הוא (אמור להיות) מחובר.</p>
+  <div class="eyebrow"><span class="brainmark">⚓</span> המוח של עוגן · מפת העסק המלאה</div>
+  <h1>כל העסק כמפת עצבים אחת <span>— מה בנוי, ומה עדיין חלום</span></h1>
+  <p class="tag">כל מחלקה בעסק היא אונה במוח; כל מודול נוירון; כל חוט סינפסה. חוט <b>מלא</b> = קיים · חוט <b>מקווקו בזהב</b> = החלום, עדיין לא נבנה. עכשיו זה כולל גם את מה שאין בכלל בתוכנה — <b>שירות לקוחות, ניהול העסק, כוח אדם, שיווק, ספקים וידע</b>. לחצו על נוירון לראות מה יש בו, מה אין, ולמי הוא (אמור להיות) מחובר.</p>
 </div>
 
 <div class="controls">
-  <button class="chip all" data-f="all" aria-pressed="true"><span class="d"></span>הכול · 16</button>
+  <button class="chip all" data-f="all" aria-pressed="true"><span class="d"></span>הכול · 26</button>
   <button class="chip ok" data-f="ok" aria-pressed="false"><span class="d"></span>בנוי · 10</button>
-  <button class="chip warn" data-f="warn" aria-pressed="false"><span class="d"></span>חלקי · 4</button>
-  <button class="chip gap" data-f="gap" aria-pressed="false"><span class="d"></span>חסר · 2</button>
+  <button class="chip warn" data-f="warn" aria-pressed="false"><span class="d"></span>חלקי · 8</button>
+  <button class="chip gap" data-f="gap" aria-pressed="false"><span class="d"></span>חסר · 8</button>
 </div>
 <div class="legend">
   <span><i class="wire"></i> חיבור קיים</span>
   <span><i class="wire dream"></i> חוט החלום — עדיין לא מחובר</span>
-  <span style="color:var(--faint)">הגרעין (16) והרשאות (15) האדומים — הם ליבת החלום</span>
+  <span style="color:var(--faint)">הגרעין (16) מחבר את הכול — וזה עדיין חסר</span>
 </div>
 
 <div class="stage">
-  <div class="map"><svg id="svg" viewBox="0 0 1000 760" role="img" aria-label="מפה עצבית של מודולי המערכת"></svg></div>
+  <div class="map"><svg id="svg" viewBox="0 0 1200 900" role="img" aria-label="מפה עצבית של כל מחלקות העסק"></svg></div>
   <aside class="panel" id="panel">
     <div id="pbody">
-      <p class="pintro"><b>16 מודולים, מערכת אחת.</b> 10 כבר בנויים וזוהרים, 4 חלקיים, ו-2 החסרים הם דווקא <b>הגרעין</b>: איחוד הנתונים וההרשאות.<br><br>החוטים המוזהבים המקווקווים הם <b>החלום</b> — החיבורים שיהפכו את הכול למוח אחד. בחרו נוירון כדי לצלול.</p>
+      <p class="pintro"><b>26 מודולים, מערכת אחת — כל העסק.</b> 10 בנויים, 8 חלקיים, 8 חסרים לגמרי (ביניהם שירות לקוחות, ניהול העסק, כוח אדם, שיווק, ספקים).<br><br>החוטים המוזהבים הם <b>החלום</b> — החיבורים שיהפכו את הכול למוח אחד. בחרו נוירון כדי לצלול.</p>
     </div>
   </aside>
 </div>
 
-<footer>מפה חיה · עוגן סיעוד ועובדים זרים בע"מ · נבנתה מקריאה בקוד של המערכות הפעילות</footer>
+<footer>מפה חיה · עוגן סיעוד ועובדים זרים בע"מ · כוללת גם מחלקות שעדיין אין להן תוכנה</footer>
 
 <script>
-const NODES = {
-  16:{t:'איחוד נתונים',x:500,y:385,s:'gap',core:true,r:20,
-      yes:'המערכות עובדות בנפרד (Firebase ל-CRM, Supabase לתיק), סנכרון פנימי.',
-      no:'מקור-אמת יחיד. אותו אדם חי בשתי מערכות. אין גשר "ליד→תיק", אין מודל נתונים מאוחד. נקודת ההשקעה מס׳ 1.'},
-  15:{t:'הרשאות',x:500,y:250,s:'gap',r:13,
-      yes:'סיסמה אחת משותפת ("12345") + בורר-רך "מחובר/ת כ־".',
-      no:'חשבונות אישיים, תפקידים והרשאות (RBAC), יומן ביקורת אמיתי. פער אבטחה שחייב להיסגר לפני הרחבת הצוות.'},
-  1:{t:'לידים',x:715,y:118,s:'ok',r:12,
-      yes:'ניהול לידים מלא, ראיון עובד אוטומטי ב-9 שפות, ייבוא/ייצוא Excel, תבניות וואטסאפ.',no:'קישור אוטומטי לתיק תפעולי (ראה איחוד).'},
-  2:{t:'התאמות',x:812,y:232,s:'ok',r:12,
-      yes:'מנוע Smart Match עם ניקוד (אזור, מין, שפה, שכר, צרכי טיפול) + הסבר "למה לא".',no:'זמינות אמת-זמן של עובדים בדרך מחו"ל.'},
-  4:{t:'השמות',x:700,y:362,s:'ok',r:14,
-      yes:'רשומת הפניה מלאה, השמות פעילות, היסטוריה דו-צדדית, מנת פתיחה/סגירה.',no:'—'},
-  3:{t:'תיקים',x:838,y:352,s:'ok',r:13,
-      yes:'כרטיס מטופל/מעסיק מפורט מאוד, מבוסס על המערכת הישנה.',no:'—'},
-  7:{t:'חידושים',x:905,y:250,s:'ok',r:12,
-      yes:'היסטוריית מסמכים מלאה (דרכון/אשרה/היתר/ביטוח/אינטרויזה), תוקף מחושב אוטומטית.',no:'—'},
-  8:{t:'ביטוח',x:900,y:452,s:'ok',r:12,
-      yes:'פוליסה מלאה, תמחור לפי יום, 12 חברות ביטוח, טופס חדש/ביטול.',no:'—'},
-  6:{t:'חוזים+חתימה',x:755,y:475,s:'ok',r:13,
-      yes:'תבניות חוזים, סימון שדות על PDF ומילוי אוטומטי, מיזוג, חתימה דיגיטלית מלאה.',no:'חתימה אלקטרונית מאושרת (תעודת חברה).'},
-  5:{t:'זכאות והיתר',x:615,y:512,s:'warn',r:12,
-      yes:'שדות היתר בתיק, היסטוריית היתרים, טופס בילטראלי.',no:'תהליך מודרך להגשה, מבחן תלות, בדיקת גמלת סיעוד, כלל 51 חודשים.'},
-  10:{t:'עו"ס',x:832,y:565,s:'ok',r:12,
-      yes:'פורטל עו"ס מחובר, ביקורים חיים מהמשרד, סגירת לולאה, דוח סוציאלי רשמי.',no:'—'},
-  11:{t:'כספים וגבייה',x:468,y:600,s:'warn',r:14,
-      yes:'חשבוניות/קבלות תואמות-חוק (מספור, נעילה, יומן), "הפק קבלה" מכל תיק, קובץ אחיד + הנה"ח.',no:'גבייה יזומה (חייבים, חוב אוטומטי, תזכורות), תעודת חתימה, API חשבוניות ישראל.'},
-  12:{t:'דוחות',x:305,y:558,s:'ok',r:13,
-      yes:'מערך דוחות ממוספר מלא (8 קבוצות), 30 ריכוזים סטטיסטיים, מגמות 12 חודשים, חיזוי הצלחה.',no:'דוח פיננסי חוצה-מערכות.'},
-  9:{t:'רשויות',x:165,y:415,s:'warn',r:13,
-      yes:'דוח רבעוני (301) אושר, דוח גבייה (306), מנגנון מנות בנוי (CP1255).',no:'כיול המנות מול קובץ אמיתי, קבצי מת"ש/ויזה/מח"ש.'},
-  13:{t:'התראות',x:158,y:262,s:'warn',r:12,
-      yes:'מנוע agenda מחשב "מה מתקרב" (חידושים, פעימות, ימי הולדת) למסך הבית.',no:'דחיפה יזומה בוואטסאפ/מייל/מסך. היום צריך לפתוח ולהסתכל. (טלגרם ירד.)'},
-  14:{t:'AI',x:290,y:178,s:'ok',r:13,
-      yes:'עוזר AI על נתונים חיים, ניסוח + תרגום + שליחה, סיכום יומי, ראיון, תמלול.',no:'AI לכספים (זיהוי חובות) ולבניית קובצי רשויות.'}
-};
-// edges — dream:true = חיבור עתידי שעדיין לא קיים
-const EDGES = [
-  // הגרעין (איחוד) — כל החוטים ממנו הם החלום
-  ...[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15].map(x=>[16,x,true]),
-  // הרשאות — שער עתידי לכל המודולים הרגישים
-  [15,3,true],[15,11,true],[15,9,true],[15,10,true],
-  // זרימות קיימות
-  [1,2],[4,3],[4,6],[4,8],[4,5],[4,11],[3,7],[3,10],[7,9],[5,9],[11,9],[11,12],[12,4],[12,7],
-  [14,1],[14,10],[14,12],
-  // גשר CRM→תפעול — החלום המרכזי
-  [2,4,true],
-  // התראות יזומות — עדיין לא מחובר
-  [13,5,true],[13,7,true],[13,9,true],[13,11,true],
-  // AI לכספים — עדיין לא
-  [14,11,true]
+const DEPTS=[
+  {t:'מכירות ולקוחות',x:600,y:44},{t:'התאמה והשמה',x:965,y:150},{t:'תיק וטיפול',x:1080,y:470},
+  {t:'כספים ודוחות',x:560,y:800},{t:'רשויות',x:300,y:685},{t:'ניהול ומודיעין',x:110,y:300},{t:'ארגון ותשתית',x:365,y:120}
 ];
-const NAME = {ok:'בנוי',warn:'חלקי',gap:'חסר'};
-const SVGNS='http://www.w3.org/2000/svg';
-const svg=document.getElementById('svg');
-const CX=500,CY=385;
-const adj={}; Object.keys(NODES).forEach(k=>adj[k]=[]);
-EDGES.forEach(([a,b,dream])=>{adj[a].push({n:b,dream:!!dream});adj[b].push({n:a,dream:!!dream});});
+const NODES={
+  16:{t:'איחוד נתונים',dept:'ארגון ותשתית',x:600,y:450,s:'gap',core:true,r:20,
+     yes:'המערכות עובדות בנפרד (Firebase ל-CRM, Supabase לתיק).',no:'מקור-אמת יחיד. אין גשר "ליד→תיק" ואין מודל נתונים מאוחד. נקודת ההשקעה מס׳ 1 — הגרעין שמחבר את כל האונות.'},
+  15:{t:'הרשאות',dept:'ארגון ותשתית',x:505,y:335,s:'gap',r:12,
+     yes:'סיסמה אחת משותפת + בורר "מחובר/ת כ־".',no:'חשבונות אישיים, תפקידים והרשאות (RBAC), יומן ביקורת. פער אבטחה לפני הרחבת הצוות.'},
+  1:{t:'לידים',dept:'מכירות ולקוחות',x:600,y:85,s:'ok',r:12,
+     yes:'ניהול לידים מלא, ראיון אוטומטי ב-9 שפות, ייבוא/ייצוא Excel.',no:'קישור אוטומטי לתיק (ראה איחוד).'},
+  23:{t:'שיווק ומקורות',dept:'מכירות ולקוחות',x:465,y:100,s:'gap',r:12,
+     yes:'קליטת לידים + QR לראיון.',no:'ניהול קמפיינים, מעקב מקור-ליד ו-ROI, אתרי נחיתה מחוברים, אוטומציית שיווק.'},
+  17:{t:'שירות לקוחות',dept:'מכירות ולקוחות',x:742,y:100,s:'warn',r:13,
+     yes:'תבניות וואטסאפ, Caller ID, יומן פעולות בכרטיס.',no:'דלפק שירות אמיתי: פניות, תלונות ובקשות החלפה עם סטטוס ו-SLA; תיק שירות לכל משפחה.'},
+  19:{t:'תקשורת מרכזית',dept:'מכירות ולקוחות',x:615,y:205,s:'warn',r:12,
+     yes:'שליחת וואטסאפ/מייל מהכרטיס, תבניות, תרגום AI.',no:'תיבה מאוחדת לכל ההתכתבויות והשיחות, תיעוד שיחות אוטומטי, מרכזייה.'},
+  2:{t:'התאמות',dept:'התאמה והשמה',x:885,y:205,s:'ok',r:12,
+     yes:'מנוע Smart Match עם ניקוד + הסבר "למה לא".',no:'זמינות אמת-זמן של עובדים בדרך מחו"ל.'},
+  26:{t:'עובד בדרך (חו"ל)',dept:'התאמה והשמה',x:1015,y:255,s:'gap',r:11,
+     yes:'—',no:'לוח סטטוס חי מול 2 חברות כוח-האדם: הזמנה→ויזה→טיסה→הגעה, עם מסמכים ולוחות זמנים.'},
+  4:{t:'השמות',dept:'התאמה והשמה',x:775,y:330,s:'ok',r:14,
+     yes:'רשומת הפניה מלאה, השמות פעילות, היסטוריה דו-צדדית.',no:'—'},
+  3:{t:'תיקים',dept:'תיק וטיפול',x:915,y:375,s:'ok',r:13,
+     yes:'כרטיס מטופל/מעסיק מפורט מאוד, מבוסס המערכת הישנה.',no:'—'},
+  7:{t:'חידושים',dept:'תיק וטיפול',x:1055,y:385,s:'ok',r:12,
+     yes:'היסטוריית מסמכים מלאה (דרכון/אשרה/היתר/ביטוח), תוקף מחושב.',no:'—'},
+  8:{t:'ביטוח',dept:'תיק וטיפול',x:1085,y:505,s:'ok',r:12,
+     yes:'פוליסה מלאה, תמחור לפי יום, 12 מבטחים.',no:'—'},
+  6:{t:'חוזים+חתימה',dept:'תיק וטיפול',x:935,y:505,s:'ok',r:12,
+     yes:'תבניות, מילוי PDF אוטומטי, חתימה דיגיטלית מלאה.',no:'חתימה אלקטרונית מאושרת (תעודת חברה).'},
+  5:{t:'זכאות והיתר',dept:'תיק וטיפול',x:785,y:470,s:'warn',r:12,
+     yes:'שדות והיסטוריית היתרים, טופס בילטראלי.',no:'תהליך מודרך להגשה, מבחן תלות, בדיקת גמלת סיעוד, כלל 51 חודשים.'},
+  10:{t:'עו"ס',dept:'תיק וטיפול',x:965,y:615,s:'ok',r:12,
+     yes:'פורטל עו"ס מחובר, ביקורים חיים, סגירת לולאה, דוח רשמי.',no:'—'},
+  11:{t:'כספים וגבייה',dept:'כספים ודוחות',x:605,y:725,s:'warn',r:14,
+     yes:'חשבוניות תואמות-חוק, "הפק קבלה" מכל תיק, קובץ אחיד + הנה"ח.',no:'גבייה יזומה (חייבים, חוב אוטומטי, תזכורות), תעודת חתימה, API חשבוניות ישראל.'},
+  12:{t:'דוחות',dept:'כספים ודוחות',x:455,y:700,s:'ok',r:13,
+     yes:'מערך ממוספר מלא, 30 ריכוזים סטטיסטיים, מגמות, חיזוי.',no:'דוח פיננסי חוצה-מערכות.'},
+  9:{t:'רשויות',dept:'רשויות',x:305,y:615,s:'warn',r:13,
+     yes:'דוח רבעוני (301) אושר, דוח גבייה (306), מנות בנוי.',no:'כיול מנות מול קובץ אמיתי, קבצי מת"ש/ויזה/מח"ש.'},
+  21:{t:'משימות וזרימות',dept:'ניהול ומודיעין',x:200,y:565,s:'warn',r:11,
+     yes:'agenda מציג "מה מתקרב".',no:'הקצאת משימות לאדם, מעקב ביצוע, זרימות עבודה אוטומטיות בין מחלקות.'},
+  13:{t:'התראות',dept:'ניהול ומודיעין',x:140,y:475,s:'warn',r:12,
+     yes:'agenda מחשב "מה מתקרב" למסך הבית.',no:'דחיפה יזומה בוואטסאפ/מייל/מסך. (טלגרם ירד.)'},
+  18:{t:'ניהול העסק',dept:'ניהול ומודיעין',x:165,y:360,s:'gap',r:14,
+     yes:'דוחות ביצועים ומגמות (פזורים בין CRM לתיק).',no:'קוקפיט הנהלה מאוחד: תזרים מזומנים, יעדים, KPI חוצי-מערכת, תמונת-על אחת בזמן אמת.'},
+  14:{t:'AI',dept:'ניהול ומודיעין',x:275,y:320,s:'ok',r:13,
+     yes:'עוזר על נתונים חיים, ניסוח + תרגום + שליחה, סיכום יומי, תמלול.',no:'AI לשירות לקוחות, לכספים ולניהול העסק.'},
+  20:{t:'צוות וכ"א',dept:'ארגון ותשתית',x:355,y:180,s:'gap',r:12,
+     yes:'בורר "מחובר/ת כ־".',no:'ניהול עובדי המשרד: נוכחות, יעדים, עמלות/בונוסים לרכזים, תיקי עובד פנימיים.'},
+  25:{t:'ידע ונהלים',dept:'ארגון ותשתית',x:230,y:225,s:'gap',r:11,
+     yes:'—',no:'מאגר נהלים, טפסים ותשובות (רשות האוכלוסין, ביטוח לאומי) נגיש לצוות ול-AI.'},
+  22:{t:'אחסון מסמכים',dept:'ארגון ותשתית',x:455,y:255,s:'warn',r:11,
+     yes:'העלאת סריקות לכל מסמך בתיק.',no:'מאגר מסמכים ארגוני מרכזי, תיקיית קבצים לכל תיק (מתוכנן/מוקפא), חיפוש.'},
+  24:{t:'ספקים ושותפים',dept:'ארגון ותשתית',x:345,y:410,s:'gap',r:12,
+     yes:'השותפות מוזכרות בתהליך.',no:'ניהול 2 חברות כוח-האדם + חברות הביטוח כספקים: חוזים, ביצועים, התחשבנות.'}
+};
+const E=(a,b,dream)=>[a,b,!!dream];
+const ALL=Object.keys(NODES).map(Number).filter(x=>x!==16);
+const EDGES=[
+  ...ALL.map(x=>[16,x,true]),                 // הגרעין — כל החוטים ממנו הם החלום
+  // חיבורים קיימים
+  E(1,2),E(4,3),E(4,6),E(4,8),E(4,5),E(3,7),E(3,10),E(7,9),E(5,9),E(11,9),E(11,12),E(12,4),E(12,7),E(14,1),E(14,10),E(14,12),
+  // חוטי החלום
+  E(2,4,1),E(1,17,1),E(1,23,1),E(17,19,1),E(19,10,1),E(19,11,1),
+  E(18,12,1),E(18,11,1),E(18,20,1),E(20,15,1),E(21,13,1),E(21,4,1),
+  E(22,3,1),E(22,6,1),E(24,26,1),E(24,8,1),E(25,5,1),E(25,9,1),E(26,4,1),
+  E(13,5,1),E(13,7,1),E(13,9,1),E(13,11,1),E(13,17,1),E(14,11,1),E(14,17,1),E(14,18,1),
+  E(15,3,1),E(15,11,1),E(15,9,1),E(15,10,1)
+];
+const NAME={ok:'בנוי',warn:'חלקי',gap:'חסר'};
+const SVGNS='http://www.w3.org/2000/svg',svg=document.getElementById('svg'),CX=600,CY=450;
+const adj={};Object.keys(NODES).forEach(k=>adj[k]=[]);
+EDGES.forEach(([a,b,d])=>{adj[a].push({n:b,dream:d});adj[b].push({n:a,dream:d});});
 
-const eLayer=document.createElementNS(SVGNS,'g');
-const edgeEls=[];
+// dept labels
+const dLayer=document.createElementNS(SVGNS,'g');
+DEPTS.forEach(d=>{const t=document.createElementNS(SVGNS,'text');t.setAttribute('x',d.x);t.setAttribute('y',d.y);t.setAttribute('text-anchor','middle');t.setAttribute('class','deptlabel');t.textContent=d.t;dLayer.appendChild(t);});
+svg.appendChild(dLayer);
+
+const eLayer=document.createElementNS(SVGNS,'g'),edgeEls=[];
 EDGES.forEach(([a,b,dream])=>{
-  const A=NODES[a],B=NODES[b];
-  const mx=(A.x+B.x)/2,my=(A.y+B.y)/2;
+  const A=NODES[a],B=NODES[b],mx=(A.x+B.x)/2,my=(A.y+B.y)/2;
   const cx=mx+(CX-mx)*0.16,cy=my+(CY-my)*0.16;
   const p=document.createElementNS(SVGNS,'path');
   p.setAttribute('d',`M${A.x} ${A.y} Q${cx} ${cy} ${B.x} ${B.y}`);
-  p.setAttribute('class','edge'+(dream?' dream':''));
+  p.setAttribute('class','edge'+(dream?' dream':'')+((a==16||b==16)?' core':''));
   if(dream)p.style.animationDuration=(5+Math.random()*4).toFixed(1)+'s';
-  p.dataset.a=a;p.dataset.b=b;
-  eLayer.appendChild(p);edgeEls.push(p);
+  p.dataset.a=a;p.dataset.b=b;eLayer.appendChild(p);edgeEls.push(p);
 });
 svg.appendChild(eLayer);
 
-const nLayer=document.createElementNS(SVGNS,'g');
-const nodeEls={};
+const nLayer=document.createElementNS(SVGNS,'g'),nodeEls={};
 Object.entries(NODES).forEach(([id,n])=>{
   const g=document.createElementNS(SVGNS,'g');
   g.setAttribute('class',`node ${n.s} breathe${n.core?' core':''}`);
-  g.setAttribute('tabindex','0');g.setAttribute('role','button');
-  g.setAttribute('aria-label',`${n.t} — ${NAME[n.s]}`);
-  const halo=document.createElementNS(SVGNS,'circle');
-  halo.setAttribute('cx',n.x);halo.setAttribute('cy',n.y);halo.setAttribute('r',n.r+6);halo.setAttribute('class','halo');
-  const dot=document.createElementNS(SVGNS,'circle');
-  dot.setAttribute('cx',n.x);dot.setAttribute('cy',n.y);dot.setAttribute('r',n.r);dot.setAttribute('class','dot');
-  const num=document.createElementNS(SVGNS,'text');
-  num.setAttribute('x',n.x);num.setAttribute('y',n.y+3);num.setAttribute('class','num');num.textContent=id;
-  const lbl=document.createElementNS(SVGNS,'text');
-  const below=n.y>CY-30;
-  lbl.setAttribute('x',n.x);lbl.setAttribute('y',n.y+(below?n.r+16:-(n.r+9)));
-  lbl.setAttribute('text-anchor','middle');lbl.setAttribute('class','lbl');lbl.textContent=n.t;
+  g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',`${n.t} — ${NAME[n.s]}`);
+  const halo=document.createElementNS(SVGNS,'circle');halo.setAttribute('cx',n.x);halo.setAttribute('cy',n.y);halo.setAttribute('r',n.r+6);halo.setAttribute('class','halo');
+  const dot=document.createElementNS(SVGNS,'circle');dot.setAttribute('cx',n.x);dot.setAttribute('cy',n.y);dot.setAttribute('r',n.r);dot.setAttribute('class','dot');
+  const num=document.createElementNS(SVGNS,'text');num.setAttribute('x',n.x);num.setAttribute('y',n.y+3);num.setAttribute('class','num');num.textContent=id;
+  const below=n.y>CY-20;const lbl=document.createElementNS(SVGNS,'text');
+  lbl.setAttribute('x',n.x);lbl.setAttribute('y',n.y+(below?n.r+15:-(n.r+8)));lbl.setAttribute('text-anchor','middle');lbl.setAttribute('class','lbl');lbl.textContent=n.t;
   g.append(halo,dot,num,lbl);
   g.addEventListener('click',()=>select(id));
   g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(id);}});
@@ -253,32 +253,19 @@ let selected=null;
 function select(id){
   selected=String(id);
   chips.forEach(c=>c.setAttribute('aria-pressed',c.dataset.f==='all'?'true':'false'));
-  const nbSet=new Set(adj[id].map(o=>String(o.n)));
-  Object.keys(NODES).forEach(k=>{
-    const g=nodeEls[k];
-    const on = k===selected || nbSet.has(k);
-    g.classList.toggle('faded',!on);
-    g.classList.toggle('sel',k===selected);
-  });
-  edgeEls.forEach(p=>{
-    const touch = p.dataset.a===selected||p.dataset.b===selected;
-    p.classList.toggle('hot',touch);
-    p.classList.toggle('dim',!touch);
-  });
-  renderPanel(id);
-}
-function renderPanel(id){
-  const n=NODES[id];
-  const seen=new Set();
-  const links=adj[id].filter(o=>{if(seen.has(o.n))return false;seen.add(o.n);return true;})
-    .map(o=>`<span class="lk${o.dream?' dream':''}" data-go="${o.n}">${NODES[o.n].t}${o.dream?' ⌁':''}</span>`).join('');
+  const nb=new Set(adj[id].map(o=>String(o.n)));
+  Object.keys(NODES).forEach(k=>{const g=nodeEls[k];const on=k===selected||nb.has(k);g.classList.toggle('faded',!on);g.classList.toggle('sel',k===selected);});
+  edgeEls.forEach(p=>{const t=p.dataset.a===selected||p.dataset.b===selected;p.classList.toggle('hot',t);p.classList.toggle('dim',!t);});
+  const n=NODES[id],seen=new Set();
+  const links=adj[id].filter(o=>{if(seen.has(o.n))return false;seen.add(o.n);return true;}).map(o=>`<span class="lk${o.dream?' dream':''}" data-go="${o.n}">${NODES[o.n].t}${o.dream?' ⌁':''}</span>`).join('');
   document.getElementById('panel').className='panel '+n.s;
   document.getElementById('pbody').innerHTML=`
     <div class="phead"><span class="pnum">${id}</span><span class="ptitle">${n.t}</span></div>
-    <span class="pstatus ${n.s}">${n.s==='ok'?'✓ בנוי ועובד':n.s==='warn'?'◑ חלקי — צריך השלמה':'✕ חסר — מהותי'}</span>
+    <div class="pdept">${n.dept}</div>
+    <span class="pstatus ${n.s}">${n.s==='ok'?'✓ בנוי ועובד':n.s==='warn'?'◑ חלקי — צריך השלמה':'✕ חסר — עדיין לא נבנה'}</span>
     <div class="pblock"><div class="h yes">▸ מה יש</div><p>${n.yes}</p></div>
     <div class="pblock"><div class="h no">▸ מה אין</div><p>${n.no}</p></div>
-    <div class="plinks"><div class="h">מחובר ל־ ${seen.size} מודולים · ⌁ = חוט חלום</div>${links}</div>
+    <div class="plinks"><div class="h">מחובר ל־ ${seen.size} · ⌁ = חוט חלום</div>${links}</div>
     <button class="reset" id="rst">↺ נקה בחירה</button>`;
   document.getElementById('rst').addEventListener('click',reset);
   document.querySelectorAll('.lk').forEach(l=>l.addEventListener('click',()=>select(l.dataset.go)));
@@ -288,14 +275,11 @@ function reset(){
   Object.keys(NODES).forEach(k=>{nodeEls[k].classList.remove('faded','sel');});
   edgeEls.forEach(p=>p.classList.remove('hot','dim'));
   document.getElementById('panel').className='panel';
-  document.getElementById('pbody').innerHTML=`<p class="pintro"><b>16 מודולים, מערכת אחת.</b> 10 בנויים, 4 חלקיים, 2 חסרים (הגרעין). החוטים המוזהבים המקווקווים הם <b>החלום</b> — החיבורים שיהפכו את הכול למוח אחד. בחרו נוירון כדי לצלול.</p>`;
+  document.getElementById('pbody').innerHTML=`<p class="pintro"><b>26 מודולים, מערכת אחת — כל העסק.</b> 10 בנויים, 8 חלקיים, 8 חסרים לגמרי (שירות לקוחות, ניהול העסק, כוח אדם, שיווק, ספקים, ידע). החוטים המוזהבים הם <b>החלום</b>. בחרו נוירון כדי לצלול.</p>`;
 }
-
 const chips=[...document.querySelectorAll('.chip')];
 chips.forEach(c=>c.addEventListener('click',()=>{
-  chips.forEach(x=>x.setAttribute('aria-pressed','false'));
-  c.setAttribute('aria-pressed','true');
-  selected=null;
+  chips.forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed','true');selected=null;
   document.getElementById('panel').className='panel';
   document.getElementById('pbody').innerHTML=`<p class="pintro">מסנן: <b>${c.textContent.trim()}</b>. לחצו על נוירון לפרטים.</p>`;
   const f=c.dataset.f;
@@ -303,7 +287,6 @@ chips.forEach(c=>c.addEventListener('click',()=>{
   edgeEls.forEach(p=>p.classList.remove('hot','dim'));
   if(f==='all')reset();
 }));
-
 document.getElementById('tg').addEventListener('click',()=>{
   const cur=document.documentElement.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
   document.documentElement.setAttribute('data-theme',cur==='dark'?'light':'dark');
